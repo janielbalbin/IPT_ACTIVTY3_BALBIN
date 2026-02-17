@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Web</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: #333;
+        font-family: Arial, sans-serif;
+      }
+
+      .container {
+        background-color: white;
+        max-width: 1000px;
+        margin: 0 auto;
+        padding-bottom: 20px;
+      }
+
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 40px;
+      }
+
+      .logo {
+        width: 150px;
+        height: auto;
+      }
+
+      nav ul {
+        list-style: none;
+        display: flex;
+        gap: 20px;
+        margin: 0;
+        padding: 0;
+      }
+
+      nav a {
+        text-decoration: none;
+        color: #333;
+        font-weight: bold;
+        font-size: 12px;
+        text-transform: uppercase;
+        display: inline-block;
+        padding: 6px 8px;
+        border-radius: 4px;
+        transition:
+          color 0.18s ease,
+          background-color 0.18s ease,
+          box-shadow 0.18s ease;
+      
+        }
+      nav a:hover,
+      nav a:focus,
+      nav a:focus-visible,
+      nav ul li:hover > a {
+        color: #fff;
+        background-color: #333;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+        outline: none;
+      }
+
+      .image {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      .content-area {
+        padding: 20px 40px;
+      }
+
+      h1 {
+        font-size: 24px;
+        margin-bottom: 20px;
+      }
+
+      p {
+        font-size: 14px;
+        line-height: 1.5;
+        margin-bottom: 15px;
+        color: #333;
+      }
+
+      .columns-container {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        margin-top: 40px;
+        margin-bottom: 40px;
+      }
+
+      .logo:hover {
+        transform: scale(1.05);
+      }
+      
+      .pink-box {
+        background-color: #ff99ff;
+        height: 200px;
+        flex: 1;
+      }
+
+      footer {
+        text-align: center;
+        font-size: 12px;
+        padding: 20px;
+        color: #333;
+      }
+
+      @media (max-width: 768px) {
+        header {
+          flex-direction: column;
+          padding: 20px 0 0 0;
+          gap: 20px;
+        }
+
+        .logo {
+          width: 100px;
+        }
+
+        nav {
+          width: 100%;
+        }
+
+        nav ul {
+          flex-direction: column;
+          align-items: center;
+          width: 100%;
+          gap: 0;
+        }
+
+        nav li {
+          width: 100%;
+          text-align: center;
+          border-top: 1px solid #ddd;
+          padding: 15px 0;
+        }
+
+        nav li:last-child {
+          border-bottom: 1px solid #ddd;
+        }
+
+        .columns-container {
+          display: flex;
+          flex-direction: column;
+          gap: 15px;
+          margin-top: 30px;
+          margin-bottom: 30px;
+        }
+      
+        .pink-box {
+          display: block;
+          width: 100%;
+          height: 300px;
+          flex: none;
+        }
+
+        .content-area {
+          padding: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <img src="img/Dota-2-Logo.png" alt="logo" class="logo" />
+        <nav>
+          <ul>
+            <li><a href="#">HOMEPAGE</a></li>
+            <li><a href="#">ABOUT US</a></li>
+            <li><a href="#">CONTACT US</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <img src="img/dire.jpg" alt="image" class="image" />
+
+      <div class="content-area">
+        <h1>Welcome Dota2 7.5.29</h1>
+
+        <p>
+           Every player becomes a part of our community, and every match
+          is an invitation to discover, remember, and celebrate skill 
+          in a way that only Dota 2 can offer.
+        </p>
+
+        <p>
+          Welcome to the Rift of Dota, where ancient battles rage eternal and legends stir like echoes from forgotten realms.
+           Here, every clash holds the thunder of eras long past, where the roars of heroes, the clash of steel,
+           and the tales of valor awaken with a spark of arcane fury. Step into the fray,
+           and let the pulse of the Ancients guide you through a saga of strategy, glory, and myth,
+           where the mundane forge becomes a crucible of power and every duel invites you to reclaim
+           the epic of a world eternal yet reborn in the soul.
+        </p>
+        <h1>Community</h1>
+
+        <p>
+          Welcome to the Rift of Dota, a realm where ancient rivalries ignite and the legacies of heroes pulse through
+           the veins of every player who converges here. This is more than competition; it’s a thriving,
+           pulsating alliance where strategies are forged, bonds are tempered, and every victory weaves a strand
+           into the epic saga of our united odyssey. Step into the fray, and become part of a dynamic brotherhood
+           hat champions the spirit of Dota together, where every triumph, every lesson, and every
+           alliance reminds us that the legends aren’t just replayed—they’re relived, as one.
+        </p>
+
+        <h1>About</h1>
+        <p>
+          About Dota 2: It’s more than just a name it’s a journey into a realm filled with
+           strategy, intensity, and endless rivalries. Here, we celebrate the spirit of competitive gaming,
+           blending adrenaline with a sense of community where every player belongs. From the matches
+           we share to the experiences we create together, Dota 2 is a place to connect, explore,
+           and relive the thrill of epic clashes while forging new legends along the way.
+        </p>
+      </div>
+
+      <footer>Copyright (c) 2013, Valve Corporation</footer>
+    </div>
+  </body>
+</html>
